@@ -191,12 +191,12 @@ footer a:hover {
   /* Kaarten compacter maken */
   .card {
     margin: 8px 0 !important;
-    padding: 10px !important;
+    padding: 10px !important; 
   }
 
   /* Afbeeldingen minder hoog */
   .card-img-top {
-    height: 150px !important;
+    /* height: 150px !important; */
     object-fit: cover;
   }
 
